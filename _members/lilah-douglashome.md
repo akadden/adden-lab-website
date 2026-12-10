@@ -1,6 +1,6 @@
 ---
 name: Lilah Douglas-Home
-image: images/photo.jpg
+image: images/Lilah.jpeg
 role: msci
 links:
 ---
